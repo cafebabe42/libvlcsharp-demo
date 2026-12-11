@@ -26,8 +26,8 @@
 
   <ItemGroup>
     <PackageReference Include="LibVLCSharp.Avalonia" Version="3.10.2" />
-    <PackageReference Condition="'$(OS_LINUX)' != ''" Include="Avalonia.Wayland" Version="12.2.0" />
-    <PackageReference Condition="'$(OS_WINDOWS)' != ''" Include="VideoLAN.LibVLC.Windows" Version="3.0.24" />
+    <PackageReference Condition="$([MSBuild]::IsOSPlatform('Linux'))" Include="Avalonia.Wayland" Version="12.2.0" />
+    <PackageReference Condition="$([MSBuild]::IsOSPlatform('Windows'))" Include="VideoLAN.LibVLC.Windows" Version="3.0.24" />
   </ItemGroup>
 
 </Project>
