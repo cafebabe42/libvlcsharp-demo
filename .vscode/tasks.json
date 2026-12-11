@@ -1,0 +1,15 @@
+{
+	"tasks": [
+		{
+			"group": {
+				"isDefault": true,
+				"kind": "build"
+			},
+			"label": "build",
+			"problemMatcher": [],
+			"task": "build",
+			"type": "dotnet"
+		}
+	],
+	"version": "2.0.0"
+}

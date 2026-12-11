@@ -16,7 +16,9 @@ class Program
     public static AppBuilder BuildAvaloniaApp()
         => AppBuilder.Configure<App>()
             .UsePlatformDetect()
+#if OS_LINUX
             .UseWayland()
+#endif
 #if DEBUG
             .WithDeveloperTools()
 #endif
