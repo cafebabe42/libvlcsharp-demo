@@ -28,13 +28,12 @@ public partial class App : Application
         base.OnFrameworkInitializationCompleted();
     }
 
-        void OnExit(object sender, ControlledApplicationLifetimeExitEventArgs e)
+        void OnExit(object? sender, ControlledApplicationLifetimeExitEventArgs e)
         {
             if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
             {
-                var vm = (MainWindowViewModel)desktop.MainWindow?.DataContext;
-                if (vm != null)
-                    vm.Dispose();
+                MainWindowViewModel? vm = desktop.MainWindow?.DataContext as MainWindowViewModel;
+                vm?.Dispose();
             }
         }
 }
