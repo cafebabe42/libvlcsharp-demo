@@ -1,6 +1,6 @@
 using Avalonia.Controls;
 
-namespace LibVLCSharpDemo;
+namespace LibVLCSharpDemo.Views;
 
 public partial class MainWindow : Window
 {
